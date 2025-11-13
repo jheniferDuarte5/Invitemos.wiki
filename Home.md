@@ -1,1 +1,1 @@
-Welcome to the Invitemos wiki!
+Bienvenidos a la página de mi proyecto de aula  ### Integrantes | NOMBRE | CORREO | NOMBRE | |-------------------------|------------------------------- |-------------------------------| |Lina Caro |lmarcelacaro@unicesar.edu.co | Scrum Master | |Jhenifer Márquez |jheniferamarquez@unicesar.edu.co | Developer | |Mayra Toro |mayratoro@unicesar.edu.co | Developer |
