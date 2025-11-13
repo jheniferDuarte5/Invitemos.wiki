@@ -1,0 +1,25 @@
+## Listado de Historias de Usuario
+
+| Identificador | Nombre | Descripción |
+|----------------|---------|-------------|
+| ASR013 | Suplantación Usuario Cliente Institucional | Como vendedor comercial, cuando el sistema detecta una solicitud para la creación de un cliente institucional nuevo, dado que la plataforma opera normalmente, yo quiero que el sistema valide la información suministrada durante el proceso de registro para denegar o permitir la creación de este usuario. Esto debe suceder el **100% de las veces**. |
+| ASR014 | Alteración Registros Inventario | Como vendedor comercial, cuando realice alguna modificación en los registros almacenados, dado que la plataforma opera normalmente, yo quiero que el sistema notifique la acción, hora y usuario para reportar el incidente de seguridad con el área correspondiente. Esto debe suceder en menos de **2 segundos**. |
+| ASR015 | Alteración Balance Ventas | Como vendedor comercial, cuando ejecute un cambio en los balances de ventas, dado que la plataforma opera normalmente, yo quiero que el sistema identifique y deshabilite el usuario que está manipulando los informes para que el atacante no siga saboteando o afectando la operación de la compañía. Esto debe suceder en menos de **1 segundo**. |
+| ASR016 | Saturar Órdenes de Compra | Como vendedor comercial, cuando intente generar en más de una ocasión la misma orden de compra, dado que la plataforma se encuentra con alto flujo transaccional, yo quiero que se me deshabilite el botón "Crear Pedido" para evitar saturar la plataforma con la misma solicitud. Esto debe suceder en menos de **2 segundos**. |
+| ASR017 | Control de Acceso a Informes Confidenciales | Como vendedor comercial, cuando un compañero solicita acceso a informes de clientes, dado que la plataforma opera normalmente, yo quiero que el sistema restrinja el acceso solo a vendedores autorizados para proteger la confidencialidad de la información. Esto debe suceder el **100% de las veces**. |
+| ASR018 | Validación Estricta de Privilegios | Como vendedor comercial, cuando me sean asignados privilegios del rol vendedor comercial, dado que la plataforma opera normalmente, yo quiero que el sistema valide estrictamente los permisos asignados para prevenir elevación no autorizada de privilegios. Esto debe suceder el **100% de las veces**. |
+| ASR019 | Suplantación en la Transmisión de Órdenes de Pedido | Como cliente institucional autorizado, cuando genere una orden de pedido, dado que el sistema opera normalmente, yo quiero que solo las personas autorizadas puedan ver su contenido para conservar su privacidad. Esto debe suceder el **100% de las veces**. |
+| ASR020 | Suplantación en la Consulta del Historial de Pedidos | Como cliente institucional autorizado, cuando se actualice y almacene el historial de pedidos después de realizar uno, dado que el sistema opera normalmente, yo quiero que solo yo pueda ver su contenido para respetar mi privacidad. Esto debe suceder el **100% de las veces**. |
+| ASR021 | Alteración en la Transmisión de Orden de Pedido | Como cliente institucional autorizado, cuando se genere una orden de pedido, dado que el sistema opera normalmente, yo quiero ser la única persona que pueda modificar la dirección de entrega para garantizar la entrega del pedido. Esto debe suceder el **100% de las veces**. |
+| ASR022 | Alteración de Evidencias de Devoluciones | Como cliente institucional autorizado, cuando consulto un registro de devolución o no conformidad, dado que el sistema opera normalmente, yo quiero ser la única persona que pueda modificar la fotografía y comentario detallado para aportar mayor claridad en la evidencia y facilitar la resolución del caso. Esto debe suceder el **100% de las veces**. |
+| ASR023 | Repudio de Devoluciones e Inconformidades | Como cliente institucional autorizado, cuando reporto una devolución o inconformidad, dado que el sistema opera normalmente, yo quiero que el sistema guarde la evidencia inmutable del reporte y sea solo accesible por mí para evitar que yo como cliente u otros puedan negar haber realizado la reclamación. Esto debe suceder el **100% de las veces**. |
+| ASR024 | Repudio en Cambios de Estado de Pedidos | Como cliente institucional autorizado, cuando se actualice el estado de un pedido, dado que el sistema opera normalmente, yo quiero guardar un log de cambios de estado del pedido para evitar que puedan negar haber realizado un cambio de estado. Esto debe suceder el **100% de las veces**. |
+
+---
+
+## Historias de Usuario Priorizadas
+
+| Identificador | Nombre |
+|----------------|---------|
+| ASR020 | Suplantación en la Consulta del Historial de Pedidos |
+| ASR022 | Alteración de Evidencias de Devoluciones |quez Duarte | [[jhenifer.marquez@unicesar.edu.co](mailto:jhenifer.marquez@unicesar.edu.co)](mailto:jhenifer.marquez@unicesar.edu.co) |
