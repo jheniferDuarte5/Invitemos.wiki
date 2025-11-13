@@ -1,7 +1,7 @@
 
 Bienvenidos a la página de mi proyecto de aula 
 
-## Proyecto AeroSync
+## Proyecto Invitemos 
 ### Integrantes
 
 |         NOMBRE          |            CORREO                    |       NOMBRE                  |            
